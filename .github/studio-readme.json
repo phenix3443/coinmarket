@@ -1,0 +1,9 @@
+{
+  "title": "coinmarket",
+  "description": "加密货币市场分析：通过 API 对加密货币价格进行分析。",
+  "navigation": {
+    "项目介绍": "#overview",
+    "问题反馈": "https://github.com/phenix3443/coinmarket/issues"
+  },
+  "badges": []
+}
